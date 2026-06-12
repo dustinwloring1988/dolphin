@@ -2,7 +2,7 @@
 
 # Dolphin
 
-A modern React application built with TanStack Start, TypeScript, and Tailwind CSS.
+A modern React application built with TanStack Start, TypeScript, and Tailwind CSS. Dolphin is a chatapp with deep research and library management
 
 ## Tech Stack
 
